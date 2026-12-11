@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>TrapCheck dossier — HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH</title>
+<style>body{font-family:system-ui,sans-serif;max-width:900px;margin:2rem auto;padding:0 1rem;color:#1c1c1c}
+.verdict{background:#b25e09;color:#fff;padding:1rem;border-radius:8px;font-size:1.4rem;font-weight:700}
+table{border-collapse:collapse;width:100%;margin:1rem 0}td,th{border:1px solid #ddd;padding:.4rem;text-align:left}
+code{font-size:.82em;word-break:break-all}footer{color:#555;font-size:.9em}</style></head>
+<body><h1>TrapCheck Agent dossier</h1>
+<p>Query: <b>HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH</b> · Mint: <code>HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH</code> · Checked 2026-12-11T06:52:53.356177Z</p>
+<div class="verdict">CAUTION — trap-safety score 60/100</div>
+<ul></ul>
+<h2>Deepest pool</h2>
+<p>MOONCAT / WBTC on pumpswap · price $0.00062 ·
+reserve $77,118 · 24h volume $4.08M ·
+age 5.85h · pools seen 20 · total reserve $182,766</p>
+<h2>Findings — every claim cites its tool call</h2>
+<table><tr><th>Severity</th><th>Claim</th><th>Points</th><th>Evidence</th></tr><tr><td>info</td><td>Mint authority revoked — supply cannot be inflated</td><td>+0</td><td><code>solana_rpc:getAccountInfo mintAuthority=None</code></td></tr><tr><td>info</td><td>Freeze authority revoked — accounts cannot be frozen</td><td>+0</td><td><code>solana_rpc:getAccountInfo freezeAuthority=None</code></td></tr><tr><td>low</td><td>Holder concentration could not be verified this run (RPC limit) — treat as unknown, not clean</td><td>-5</td><td><code>solana_rpc:getTokenLargestAccounts value=None</code></td></tr><tr><td>low</td><td>Deepest pool reserve is $77,118</td><td>-5</td><td><code>coingecko_onchain:token_pools reserve_in_usd=77117.9495</code></td></tr><tr><td>medium</td><td>Deepest pool is 5.8h old</td><td>-12</td><td><code>coingecko_onchain:token_pools pool_created_at=2026-12-11T01:02:09Z</code></td></tr><tr><td>medium</td><td>24h volume is 52.9x the reserve — churn/wash-trading pattern</td><td>-10</td><td><code>coingecko_onchain:token_pools volume_usd.h24/reserve_in_usd=52.85</code></td></tr><tr><td>medium</td><td>Price is +1329% in 24h — parabolic, late-entry trap risk</td><td>-8</td><td><code>coingecko_onchain:token_pools price_change_percentage.h24=1328.95</code></td></tr></table>
+<h2>Pools (by reserve)</h2>
+<table><tr><th>Pool</th><th>DEX</th><th>Reserve</th><th>24h volume</th><th>Created</th></tr><tr><td>MOONCAT / WBTC</td><td>pumpswap</td><td>$77,118</td><td>$4.08M</td><td>2026-12-11T01:02:09Z</td></tr><tr><td>MOONCAT / SOL</td><td>meteora</td><td>$35,114</td><td>$328,080</td><td>2026-12-11T01:26:47Z</td></tr><tr><td>MOONCAT / SOL</td><td>meteora</td><td>$12,860</td><td>$150,269</td><td>2026-12-11T01:05:32Z</td></tr><tr><td>MOONCAT / USDC</td><td>meteora-dlmm-pro</td><td>$12,432</td><td>$32,495</td><td>2026-12-11T02:03:42Z</td></tr><tr><td>MOONCAT / SOL</td><td>meteora-dlmm-pro</td><td>$5,936</td><td>$322,238</td><td>2026-12-11T01:06:12Z</td></tr><tr><td>MOONPEPE / MOONCAT</td><td>pump-fun</td><td>$4,841</td><td>$2,311</td><td>2026-12-11T01:10:06Z</td></tr><tr><td>PEPE / MOONCAT</td><td>pump-fun</td><td>$4,535</td><td>$28,569</td><td>2026-12-11T01:15:27Z</td></tr><tr><td>MI / MOONCAT</td><td>pump-fun</td><td>$3,830</td><td>$1,972</td><td>2026-12-11T01:10:44Z</td></tr><tr><td>moondog / MOONCAT</td><td>pump-fun</td><td>$3,791</td><td>$70,980</td><td>2026-12-11T01:18:26Z</td></tr><tr><td>MOONDOG / MOONCAT</td><td>pump-fun</td><td>$3,248</td><td>$2,525</td><td>2026-12-11T01:09:41Z</td></tr></table>
+<footer><p>Pool/market data: CoinGecko (GeckoTerminal onchain API). Mint/holder data: Solana mainnet JSON-RPC.</p><p>Research aid, not financial advice. Rule-based scoring; verify authorities and holder identities before acting.</p></footer>
+</body></html>
