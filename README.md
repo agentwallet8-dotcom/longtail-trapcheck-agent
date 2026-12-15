@@ -11,6 +11,22 @@ and other agents can call it over **MCP**.
 Built during the Long Tail Hackathon (Superteam × CoinGecko), AI Agents
 track, December 2026. Python 3.10+ standard library only — zero installs.
 
+## Screenshots (live runs, 15 Dec 2026)
+
+BONK dossier — GO 80/100, with a ticker-impersonation warning (a second
+mint shares the BONK ticker) and every finding citing its tool call:
+
+![TrapCheck BONK dossier](screenshots/trapcheck-bonk-dossier.svg)
+
+USDC dossier — CAUTION 50/100: regulated stablecoins legitimately keep
+live mint/freeze authorities, and the scorer flags them mechanically:
+
+![TrapCheck USDC caution dossier](screenshots/trapcheck-usdc-caution.svg)
+
+Watchlist scan — re-checks watched tokens and reports state-change alerts:
+
+![TrapCheck watchlist scan](screenshots/trapcheck-watch-scan.svg)
+
 ## Why
 
 Long-tail Solana tokens are where retail gets trapped: live mint/freeze

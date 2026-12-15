@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="488" viewBox="0 0 1280 488" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13.5">
+<rect width="1280" height="488" rx="10" fill="#010409"/>
+<rect width="1280" height="42" rx="10" fill="#161b22"/>
+<circle cx="24" cy="21" r="6" fill="#ff5f57"/><circle cx="44" cy="21" r="6" fill="#febc2e"/><circle cx="64" cy="21" r="6" fill="#28c840"/>
+<text x="84" y="26" fill="#c9d1d9" font-size="14">TrapCheck - live BONK dossier (15 Dec 2026)</text>
+<text xml:space="preserve" x="24" y="73" fill="#7ee787">$ python3 -m trapcheck check BONK</text>
+<text xml:space="preserve" x="24" y="92" fill="#e6edf3">=== TrapCheck Agent dossier ===</text>
+<text xml:space="preserve" x="24" y="111" fill="#e6edf3">Query: BONK  Mint: DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263  Checked: 2026-12-15T19:43:36.719317Z</text>
+<text xml:space="preserve" x="24" y="130" fill="#7ee787">VERDICT: GO  (trap-safety score 80/100)</text>
+<text xml:space="preserve" x="24" y="149" fill="#e6edf3">  TICKER WARNING: 2 distinct mints share this ticker: DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263 (16 pools),</text>
+<text xml:space="preserve" x="24" y="168" fill="#e6edf3">    BonkUg9t46HnxF4erZzmnB4Ae6oEcDS4V66zqUoUhwWY (1 pools)</text>
+<text xml:space="preserve" x="24" y="187" fill="#e6edf3">Deepest pool: Bonk / SOL on orca (5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9)</text>
+<text xml:space="preserve" x="24" y="206" fill="#e6edf3">  price $1.81e-06 | reserve $175,460 | 24h vol $180,046 | age 5491.73h | 24h -2.2%</text>
+<text xml:space="preserve" x="24" y="225" fill="#e6edf3">Pools seen: 20 | total reserve $626,361</text>
+<text xml:space="preserve" x="24" y="244" fill="#e6edf3">Mint authority: revoked | Freeze authority: revoked | decimals 5</text>
+<text xml:space="preserve" x="24" y="263" fill="#e6edf3">Findings (each cites its tool-call evidence):</text>
+<text xml:space="preserve" x="24" y="282" fill="#e6edf3">  [info] Mint authority revoked — supply cannot be inflated (+0) &lt;- solana_rpc:getAccountInfo mintAuthority=None</text>
+<text xml:space="preserve" x="24" y="301" fill="#e6edf3">  [info] Freeze authority revoked — accounts cannot be frozen (+0) &lt;- solana_rpc:getAccountInfo freezeAuthority=None</text>
+<text xml:space="preserve" x="24" y="320" fill="#e6edf3">  [low] Holder concentration could not be verified this run (RPC limit) — treat as unknown, not clean (-5) &lt;-</text>
+<text xml:space="preserve" x="24" y="339" fill="#e6edf3">    solana_rpc:getTokenLargestAccounts value=None</text>
+<text xml:space="preserve" x="24" y="358" fill="#e6edf3">  [low] Deepest pool reserve is $175,460 (-5) &lt;- coingecko_onchain:token_pools reserve_in_usd=175459.531</text>
+<text xml:space="preserve" x="24" y="377" fill="#e6edf3">  [medium] FDV is 910x the deepest reserve — valuation rests on thin liquidity (-10) &lt;- coingecko_onchain:token_pools</text>
+<text xml:space="preserve" x="24" y="396" fill="#e6edf3">    fdv_usd/reserve_in_usd=910.1</text>
+<text xml:space="preserve" x="24" y="415" fill="#e6edf3">Trace: coingecko_onchain:search_pools -&gt; coingecko_onchain:token_pools -&gt; solana_rpc:getAccountInfo -&gt;</text>
+<text xml:space="preserve" x="24" y="434" fill="#e6edf3">    solana_rpc:getTokenLargestAccounts</text>
+<text xml:space="preserve" x="24" y="453" fill="#e6edf3">Pool/market data: CoinGecko (GeckoTerminal onchain API). Mint/holder data: Solana mainnet JSON-RPC.</text>
+<text xml:space="preserve" x="24" y="472" fill="#e6edf3">Research aid, not financial advice. Rule-based scoring; verify authorities and holder identities before acting.</text>
+</svg>

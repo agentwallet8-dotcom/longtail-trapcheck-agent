@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="336" viewBox="0 0 1280 336" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13.5">
+<rect width="1280" height="336" rx="10" fill="#010409"/>
+<rect width="1280" height="42" rx="10" fill="#161b22"/>
+<circle cx="24" cy="21" r="6" fill="#ff5f57"/><circle cx="44" cy="21" r="6" fill="#febc2e"/><circle cx="64" cy="21" r="6" fill="#28c840"/>
+<text x="84" y="26" fill="#c9d1d9" font-size="14">TrapCheck - watchlist scan (15 Dec 2026)</text>
+<text xml:space="preserve" x="24" y="73" fill="#7ee787">$ python3 -m trapcheck watch scan</text>
+<text xml:space="preserve" x="24" y="92" fill="#e6edf3">{</text>
+<text xml:space="preserve" x="24" y="111" fill="#e6edf3">  &quot;scanned_at&quot;: &quot;2026-12-15T19:44:13.214290Z&quot;,</text>
+<text xml:space="preserve" x="24" y="130" fill="#e6edf3">  &quot;entries&quot;: [</text>
+<text xml:space="preserve" x="24" y="149" fill="#e6edf3">    {</text>
+<text xml:space="preserve" x="24" y="168" fill="#e6edf3">      &quot;mint&quot;: &quot;DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263&quot;,</text>
+<text xml:space="preserve" x="24" y="187" fill="#e6edf3">      &quot;query&quot;: &quot;BONK&quot;,</text>
+<text xml:space="preserve" x="24" y="206" fill="#e6edf3">      &quot;verdict&quot;: &quot;GO&quot;,</text>
+<text xml:space="preserve" x="24" y="225" fill="#e6edf3">      &quot;score&quot;: 80,</text>
+<text xml:space="preserve" x="24" y="244" fill="#e6edf3">      &quot;alerts&quot;: []</text>
+<text xml:space="preserve" x="24" y="263" fill="#e6edf3">    }</text>
+<text xml:space="preserve" x="24" y="282" fill="#e6edf3">  ],</text>
+<text xml:space="preserve" x="24" y="301" fill="#e6edf3">  &quot;alert_count&quot;: 0</text>
+<text xml:space="preserve" x="24" y="320" fill="#e6edf3">}</text>
+</svg>
